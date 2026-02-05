@@ -100,7 +100,7 @@ APIs are integrated directly in the code – no need for separate environment va
 ### Installation
 1. Clone the repo:
    ```sh
-   git clone [https://github.com/woodocarlo/traditional-arts-platform.git](https://github.com/woodocarlo/traditional-arts-platform.git)
+   git clone https://github.com/Yashika-28/traditional-arts-platform.git
 2. Install dependencies:
    ```sh
    npm install
