@@ -127,11 +127,3 @@ Click the "?" icon in the header for guided tours and step-by-step instructions 
 ## **🤝 Contributing**
 
 We welcome contributions to make Kalasakhi even better! Fork the repo, make your changes, and submit a pull request. For major features, open an issue first to discuss.
-
-## **💬 Contact**
-
-Nischal Sharma  
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nischal-sharma-49692025b/)  
-- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nischalsharma2037@gmail.com)  
-
-Project Link: [https://github.com/woodocarlo/traditional-arts-platform](https://github.com/woodocarlo/traditional-arts-platform)
