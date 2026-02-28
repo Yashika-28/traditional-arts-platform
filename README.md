@@ -1,6 +1,5 @@
 <div align="center">
   <img src="https://i.postimg.cc/CxcHHGGp/image.png" alt="Kalasakhi Logo" width="150" />
-  <h1>Kalasakhi</h1>
   <p>
     Your AI-Powered Art Friend: Empowering traditional artisans to bridge heritage crafts with the digital world. From timeless traditions to trending hashtags.
   </p>
