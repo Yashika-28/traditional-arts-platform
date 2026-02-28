@@ -124,7 +124,7 @@ Click the "?" icon in the header for guided tours and step-by-step instructions 
 *(Tip: Use high-quality photos and detailed descriptions for optimal AI-generated content.)*
 
 
-## **📄 License
+## **📄 License**
 
 This project is open source and available under the [Apache 2.0 License](https://github.com/Yashika-28/traditional-arts-platform/blob/main/LICENSE).
 
