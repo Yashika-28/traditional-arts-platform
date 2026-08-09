@@ -22,10 +22,7 @@
   <a href="https://traditional-arts-platform.vercel.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Vercel-blue?style=for-the-badge&logo=vercel" alt="Live Demo" />
   </a>
-  <a href="https://youtu.be/xm7g_fWP_zk?si=VCuAAbJbPWty3yFL">
-    <img src="https://img.shields.io/badge/Watch%20Demo-YouTube-red?style=for-the-badge&logo=youtube" alt="Watch Demo" />
-  </a>
-</div>
+  </div>
 
 ---
 
